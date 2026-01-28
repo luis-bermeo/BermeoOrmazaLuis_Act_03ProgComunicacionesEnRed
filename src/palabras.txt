@@ -1,0 +1,10 @@
+Hola Hello Hi
+Adiós Bye Goodbye
+Casa House Home
+Perro Dog
+Gato Cat
+Rojo Red
+Azul Blue
+Verde Green
+Blanco White
+Negro Black
